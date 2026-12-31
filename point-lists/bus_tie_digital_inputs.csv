@@ -1,0 +1,7 @@
+point_id,breaker,signal,bus_scope,commissioning_check
+DI-01,Incomer 1 (QF1),Breaker Closed Status,Bus Section I,Verify auxiliary contact state matches breaker indicator
+DI-02,Incomer 1 (QF1),Trip / Fault Alarm,Bus Section I,Separate fault trip from manual opening in SCADA log
+DI-03,Incomer 2 (QF2),Breaker Closed Status,Bus Section II,Verify auxiliary contact state matches breaker indicator
+DI-04,Incomer 2 (QF2),Trip / Fault Alarm,Bus Section II,Separate fault trip from manual opening in SCADA log
+DI-05,Bus Tie (QF3),Bus Tie Closed Status,Bus I <-> Bus II,Log alongside IT insulation alarms to identify split vs. coupled bus
+DI-06,Bus Tie (QF3),Bus Tie Trip / Fault Alarm,Bus I <-> Bus II,Confirm interlock sequencing with QF1/QF2 during transfer
