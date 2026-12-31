@@ -1,0 +1,73 @@
+{
+  "publisher": "ARETEK Electrical (Shanghai) Co., Ltd.",
+  "canonical_references": {
+    "distribution_automation_point_list": "https://www.aretek.net/news/distribution-automation-switchboard-point-list",
+    "dc_panel_feeder_mapping": "https://www.aretek.net/news/dc-panel-earth-fault-feeder-location",
+    "marine_split_bus_ias": "https://www.aretek.net/solutions/marine-power",
+    "acb_ratings": "https://www.aretek.net/products/346614"
+  },
+  "switchboard_bus_tie_digital_inputs": [
+    {
+      "point_id": "DI-01",
+      "breaker": "Incomer 1 (QF1)",
+      "signal": "Breaker Closed Status",
+      "purpose": "Confirm Source 1 energization on Bus Section I"
+    },
+    {
+      "point_id": "DI-02",
+      "breaker": "Incomer 1 (QF1)",
+      "signal": "Trip / Fault Alarm",
+      "purpose": "Distinguish protective trip from manual open"
+    },
+    {
+      "point_id": "DI-03",
+      "breaker": "Incomer 2 (QF2)",
+      "signal": "Breaker Closed Status",
+      "purpose": "Confirm Source 2 energization on Bus Section II"
+    },
+    {
+      "point_id": "DI-04",
+      "breaker": "Incomer 2 (QF2)",
+      "signal": "Trip / Fault Alarm",
+      "purpose": "Distinguish protective trip from manual open"
+    },
+    {
+      "point_id": "DI-05",
+      "breaker": "Bus Tie (QF3)",
+      "signal": "Bus Tie Closed Status",
+      "purpose": "Attribute insulation or residual-current alarms to single split bus vs. coupled common bus"
+    },
+    {
+      "point_id": "DI-06",
+      "breaker": "Bus Tie (QF3)",
+      "signal": "Bus Tie Trip / Fault Alarm",
+      "purpose": "Detect abnormal tie opening during dual-source transfer or short-circuit clearance"
+    }
+  ],
+  "dc_panel_ch02_disambiguation_example": [
+    {
+      "device_address": 1,
+      "channel_id": "CH01",
+      "bus_section": "DC Bus I",
+      "cubicle_feeder": "Feeder 1A (Protection Relay Supply I)"
+    },
+    {
+      "device_address": 1,
+      "channel_id": "CH02",
+      "bus_section": "DC Bus I",
+      "cubicle_feeder": "Feeder 1B (Switchgear Control I)"
+    },
+    {
+      "device_address": 2,
+      "channel_id": "CH01",
+      "bus_section": "DC Bus II",
+      "cubicle_feeder": "Feeder 2A (Protection Relay Supply II)"
+    },
+    {
+      "device_address": 2,
+      "channel_id": "CH02",
+      "bus_section": "DC Bus II",
+      "cubicle_feeder": "Feeder 2B (Switchgear Control II)"
+    }
+  ]
+}
